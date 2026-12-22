@@ -1,6 +1,34 @@
+# Algorithmic Diffusion on YouTube
+
+Tyulemissova et al. [Algorithmic Diffusion on YouTube: A Machine Learning Analysis of Channel-Level Information Spread and Its Cross-Platform Generalisability](https://doi.org/10.3390/make8090272). *Machine Learning and Knowledge Extraction* (2026).
+
+This repository contains manuscript sources. For the experiments, data preparation and analysis, see [Algorithmic-Diffusion-on-YouTube](https://github.com/KuznetsovKarazin/Algorithmic-Diffusion-on-YouTube). Use the journal version for the published text.
+
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{tyulemissova2026youtube,
+  author  = {Tyulemissova, Dana and Shaikhanova, Aigul and Kuznetsov, Oleksandr and Sambetova,
+             Aigerim and Iklassova, Kainizhamal and Sarsenbayeva, Aisanim},
+  title   = {{Algorithmic Diffusion on YouTube: A Machine Learning Analysis of Channel-Level
+             Information Spread and Its Cross-Platform Generalisability}},
+  journal = {Machine Learning and Knowledge Extraction},
+  year    = {2026},
+  volume  = {8},
+  number  = {9},
+  pages   = {272},
+  doi     = {10.3390/make8090272}
+}
+```
+
+</details>
+
+---
+
 <div align="center">
 
-# The WebLatex
+## The WebLatex
 
 ![image](https://user-images.githubusercontent.com/54777542/224550592-657a2f4e-bd46-4f11-85af-e9b299650434.jpg)
 
